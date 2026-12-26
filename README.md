@@ -1,5 +1,9 @@
 [English](README.md) | [简体中文](README.zh-cn.md) | [日本語](README.ja.md) | [Русский](README.ru.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português (Brasil)](README.pt-br.md) | [Italiano](README.it.md)
 
+> [!IMPORTANT]
+> This is a modified copy of [oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent), not the
+> original software. Changed on 2026-12-26: memory repositories set git's `core.fsync` to `committed`.
+
 > [!NOTE]
 > **OmO 5.0: OmO ❤️ Pi**
 > Install it with `curl -fsSL https://get.omo.dev/install.sh | bash`. Memory system, CodeMode, Anthropic subscriptions, all covered.
